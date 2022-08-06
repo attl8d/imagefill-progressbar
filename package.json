@@ -8,7 +8,7 @@
   "module": "lib-esm/imagefill-progressbar.js",
   "scripts": {
     "test": "echo \"No test specified\"",
-    "start": "webpack-dev-server --open --config webpack.dev.js",
+    "start": "npm run start:examples",
     "clean": "shx rm -rf _bundles lib lib-esm build",
     "compile": "npm run clean && tsc && tsc -m es6 --outDir lib-esm",
     "bundle": "cross-env webpack --config webpack.prod.js",
